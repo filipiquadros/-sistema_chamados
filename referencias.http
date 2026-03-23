@@ -1,0 +1,41 @@
+POST http://localhost:3000/usuarios
+Content-Type: application/json
+
+{
+    "nome": "Kayson Caetano",
+    "email": "Loenardo@example.com",
+    "senha": "1234"
+}
+
+### 
+POST http://localhost:3000/chamados
+Content-Type: application/json
+
+{
+    "titulo": "Computador não liga",
+    "descricao": "A fonte está fazendo um barulho estranho",
+    "responsavel_id": 1 
+}
+
+### 
+GET http://localhost:3000/chamados?responsavel_id=1
+
+### 
+GET http://localhost:3000/chamados/1
+
+### 
+PUT http://localhost:3000/chamados/1
+Content-Type: application/json
+
+{
+    "titulo": "Computador não tá querendo funcionar",
+    "descricao": "A fonte não para de fazer um barulho estranho",
+    "responsavel_id": 1
+}
+
+### 
+DELETE http://localhost:3000/chamados/1
+
+###
+DELETE http://localhost:3000/usuarios/1
+
